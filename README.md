@@ -268,3 +268,7 @@ GitHub: https://github.com/nitin-sarathe
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+
+## 📸 Project Dashboard
+
+![Project Dashboard](dashboard.png)
